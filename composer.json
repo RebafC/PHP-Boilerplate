@@ -4,16 +4,16 @@
     "type": "project",
     "minimum-stability": "dev",
     "require": {
-        "php": "^8.2",
-        "altorouter/altorouter": "^2.0",
+        "php": "^8.3",
+        "altorouter/altorouter": "^2|^3",
         "gabordemooij/redbean": "dev-master",
-        "plasticbrain/php-flash-messages": "^1.0",
-        "tracy/tracy": "^2.8",
-        "twig/twig": "^3.0"
+        "plasticbrain/php-flash-messages": "^1|^2",
+        "tracy/tracy": "^2|^3",
+        "twig/twig": "^3"
     },
     "require-dev": {
         "approvals/approval-tests": "dev-Main",
-        "phpunit/phpunit": "^9.0|^10.0",
+        "phpunit/phpunit": "^9|^10|^11",
         "rector/rector": "dev-main"
     },
     "autoload": {
@@ -34,7 +34,10 @@
     ],
     "config": {
         "sort-packages": true,
-        "optimize-autoloader": true
+        "optimize-autoloader": true,
+        "platform": {
+            "php": "8.3"
+        }
     },
     "scripts": {
         "rector-dr": "vendor/bin/rector --dry-run",
